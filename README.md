@@ -176,3 +176,6 @@ The final output should be a personalised follow-up email that employees can rev
 - **Relevance:** v2 better addresses customer needs by including specific progress, responsible teams and next steps.
 - **Usability:** v2 provides a more practical email structure, although employees must still verify information and complete placeholders before sending.
 **Conclusion:** v2 achieved a stronger overall result by improving progress transparency, personalisation and practical usability. However, human verification remains necessary because AI cannot independently confirm complaint status or guarantee resolution.
+# Related Prompts
+
+Previous in chain: [P01](https://github.com/nhat0nam550102-code/01---Product-Inventory-Planning.git),[P02](https://github.com/nhatnam550102-code/P02-Sales-Demand-Analysis-Assistant.git), [P03](https://github.com/nhatnam550102-code/P03-Inventory-Stock-Allocation.git), [P05](https://github.com/nhatnam550102-code/P05---Pre-Shift-Briefing-Assistant.git), [P07](https://github.com/nhatnam550102-code/P07---Customer-handling-.git), [P08](https://github.com/nhatnam550102-code/P08---Customer-FAQ-Assistant.git), [P09](https://github.com/nhatnam550102-code/P09-customer-repsone-draft-assistan-.git),[P10](https://github.com/nhatnam550102-code/P10-Complaint-summary-assistant-.git)
